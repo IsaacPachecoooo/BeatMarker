@@ -152,7 +152,7 @@ const App: React.FC = () => {
                 </div>
                 <ol className="list-decimal list-inside space-y-2 text-slate-300 ml-2">
                   <li>Exporta el archivo <b>XML</b> desde esta app.</li>
-                  <li>En Premiere Pro, ve a <b>Archivo > Importar...</b> (o Ctrl+I).</li>
+                  <li>En Premiere Pro, ve a <b>Archivo &gt; Importar...</b> (o Ctrl+I).</li>
                   <li>Selecciona el archivo XML descargado.</li>
                   <li>Premiere creará una nueva <b>Secuencia</b> que contiene todos los marcadores en su posición exacta.</li>
                   <li>Puedes copiar estos marcadores a tu secuencia principal o editar directamente en la nueva.</li>
@@ -168,7 +168,7 @@ const App: React.FC = () => {
                 <ol className="list-decimal list-inside space-y-2 text-slate-300 ml-2">
                   <li>Exporta el archivo <b>JSX</b> desde esta app.</li>
                   <li>En After Effects, <b>selecciona la capa</b> donde quieras los marcadores.</li>
-                  <li>Ve al menú <b>Archivo > Scripts > Ejecutar archivo de script...</b></li>
+                  <li>Ve al menú <b>Archivo &gt; Scripts &gt; Ejecutar archivo de script...</b></li>
                   <li>Selecciona el archivo .jsx descargado. ¡Listo!</li>
                 </ol>
               </section>
@@ -459,7 +459,7 @@ const App: React.FC = () => {
                         </div>
                         <div>
                             <p className="text-sm font-bold">Premiere Pro (XML)</p>
-                            <p className="text-[10px] text-slate-500 italic">Archivo > Importar en Premiere</p>
+                            <p className="text-[10px] text-slate-500 italic">Archivo &gt; Importar en Premiere</p>
                         </div>
                     </button>
                     <button 
